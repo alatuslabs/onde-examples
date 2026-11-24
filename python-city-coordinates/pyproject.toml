@@ -1,0 +1,9 @@
+[project]
+name = "python-city-coordinates"
+version = "0.1.0"
+description = "Geocode city names to latitude, longitude, and time zones with Onde City API."
+requires-python = ">=3.9"
+dependencies = ["requests"]
+
+[project.optional-dependencies]
+pandas = ["pandas"]

@@ -7,6 +7,7 @@ Each folder is self-contained with its own dependencies and setup instructions.
 | Starter | Stack | Endpoints | Guides |
 | --- | --- | --- | --- |
 | [`nextjs-city-autocomplete`](nextjs-city-autocomplete) | Next.js, shadcn/ui, TypeScript | `/v1/cities/autocomplete`, `/v1/cities/reverse` | [Tutorial](https://onde.earth/blog/nextjs-city-autocomplete), [Docs](https://onde.earth/docs/city-autocomplete) |
+| [`python-city-coordinates`](python-city-coordinates) | Python, requests, pandas | `/v1/cities/search` | [Tutorial](https://onde.earth/blog/python-latitude-longitude-city-name), [Docs](https://onde.earth/docs/search) |
 
 ## Copy a single example
 

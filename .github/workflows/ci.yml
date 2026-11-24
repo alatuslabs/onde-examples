@@ -27,3 +27,19 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm run build
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        example:
+          - python-city-coordinates
+    defaults:
+      run:
+        working-directory: ${{ matrix.example }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --no-project --with requests python -m py_compile *.py
+      - run: uv run --no-project --with requests python -m unittest discover -v
