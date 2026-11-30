@@ -13,6 +13,7 @@ jobs:
       matrix:
         example:
           - nextjs-city-autocomplete
+          - nextjs-country-picker
     defaults:
       run:
         working-directory: ${{ matrix.example }}
