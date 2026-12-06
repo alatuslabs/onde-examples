@@ -1,0 +1,9 @@
+[project]
+name = "python-batch-reverse-geocoding"
+version = "0.1.0"
+description = "Reverse geocode single or batched coordinates to city names and time zones with Onde City API."
+requires-python = ">=3.9"
+dependencies = ["requests"]
+
+[project.optional-dependencies]
+pandas = ["pandas"]

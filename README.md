@@ -9,6 +9,7 @@ Each folder is self-contained with its own dependencies and setup instructions.
 | [`nextjs-city-autocomplete`](nextjs-city-autocomplete) | Next.js, shadcn/ui, TypeScript | `/v1/cities/autocomplete`, `/v1/cities/reverse` | [Tutorial](https://onde.earth/blog/nextjs-city-autocomplete), [Docs](https://onde.earth/docs/city-autocomplete) |
 | [`nextjs-country-picker`](nextjs-country-picker) | Next.js, shadcn/ui, TypeScript | `/v1/countries`, `/v1/countries/autocomplete` | [Tutorial](https://onde.earth/blog/nextjs-country-picker), [Docs](https://onde.earth/docs/country-autocomplete) |
 | [`python-city-coordinates`](python-city-coordinates) | Python, requests, pandas | `/v1/cities/search` | [Tutorial](https://onde.earth/blog/python-latitude-longitude-city-name), [Docs](https://onde.earth/docs/search) |
+| [`python-batch-reverse-geocoding`](python-batch-reverse-geocoding) | Python, requests, pandas | `/v1/cities/reverse`, `/v1/cities/reverse/batch` | [Tutorial](https://onde.earth/blog/python-reverse-geocoding-city-name), [Docs](https://onde.earth/docs/batch-geocoding) |
 
 ## Copy a single example
 

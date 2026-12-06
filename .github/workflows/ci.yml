@@ -36,6 +36,7 @@ jobs:
       matrix:
         example:
           - python-city-coordinates
+          - python-batch-reverse-geocoding
     defaults:
       run:
         working-directory: ${{ matrix.example }}
