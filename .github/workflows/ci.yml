@@ -14,6 +14,7 @@ jobs:
         example:
           - nextjs-city-autocomplete
           - nextjs-country-picker
+          - nextjs-country-state-city
     defaults:
       run:
         working-directory: ${{ matrix.example }}
