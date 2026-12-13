@@ -46,3 +46,15 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: uv run --no-project --with requests python -m py_compile *.py
       - run: uv run --no-project --with requests python -m unittest discover -v
+
+  typescript:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rest-countries-migration
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run typecheck
+      - run: bun test

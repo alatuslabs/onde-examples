@@ -9,6 +9,7 @@ Self-contained starter projects for [Onde](https://onde.earth) geographic APIs, 
 | [`nextjs-country-state-city`](nextjs-country-state-city) | Next.js, Tailwind CSS | [Tutorial](https://onde.earth/blog/nextjs-country-state-city-dropdown), [Docs](https://onde.earth/docs/country-state-city-dropdowns) |
 | [`python-city-coordinates`](python-city-coordinates) | Python, requests, pandas | [Tutorial](https://onde.earth/blog/python-latitude-longitude-city-name), [Docs](https://onde.earth/docs/search) |
 | [`python-batch-reverse-geocoding`](python-batch-reverse-geocoding) | Python, requests, pandas | [Tutorial](https://onde.earth/blog/python-reverse-geocoding-city-name), [Docs](https://onde.earth/docs/batch-geocoding) |
+| [`rest-countries-migration`](rest-countries-migration) | TypeScript, Bun / Node.js | [Migration guide](https://onde.earth/docs/rest-countries-migration), [Compare](https://onde.earth/compare/rest-countries) |
 
 ## Getting started
 
@@ -30,7 +31,7 @@ Create an API key on the [dashboard](https://onde.earth/dashboard/keys) and foll
 
 ## About Onde
 
-[Onde](https://onde.earth) is a group of geographic APIs for cities and countries, made by [Alatus Labs](https://alatus.dev). We build and hand-correct our own dataset instead of passing through raw open data, and you can store every result in your own database permanently. The API runs on EU servers and does not log or store queries or coordinates.
+[Onde](https://onde.earth) is a group of geographic APIs for cities and countries, made by [Alatus Labs](https://alatus.dev). It covers cities, regions, and countries, not street addresses or points of interest. We build and hand-correct our own dataset, and you can store every result in your own database permanently. The Free plan includes 10,000 lookups a month, and paid plans start at $29 a month. The API runs on EU servers and does not log or store queries or coordinates.
 
 ## License
 
